@@ -8,7 +8,7 @@ Once everything is in place:
 
  * Cut a release branch for major or minor releases. Branch name should be ``v{major}.{minor}.x``.
  * Increment the release on master. This should take the form of ``v{new_major}.{new_minor}.dev1``. Place where version is important: ``setup.py, lib/cartopy/__init__.py, docs/source/_static/version_switch.js``.
- * Tag a release with these versions correctly set. A release candidate may be necessary for invasive changes - communicate this with cartopy-dev before the fact.
+ * Tag a release with these versions correctly set. A release candidate may be necessary for invasive changes - communicate this with cartopy-dev before the fact. (e.g. ```git tag -a v0.12.0rc1 -m "v0.12.0rc1" && git push upstream --tag```)
  * Build the documentation for the tagged version. Ensure that your build is from a clean checkout, and doesn't have any configuration files etc. (cartopy.siteconfig). Add this built documentation to https://github.com/SciTools/scitools.org.uk. It will need to be uploaded once merged - @pelson has upload permission to scitools.org.uk.
 
 TODO:
