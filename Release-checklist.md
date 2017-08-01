@@ -13,7 +13,7 @@ Once everything is in place:
 
 TODO:
 
- * Upload to pypi (https://github.com/SciTools/cartopy/issues/610#issuecomment-99170996)
+ * Upload to pypi (https://github.com/SciTools/cartopy/issues/610#issuecomment-99170996) (``twine upload dist/...``)
  * Notify mpl-devel
  * Notify iris mailinglist
  * Publicize in other ways (perhaps twitter, etc.)
