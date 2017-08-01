@@ -13,8 +13,8 @@ Once everything is in place:
 
 TODO:
 
- * Upload to pypi
+ * Upload to pypi (https://github.com/SciTools/cartopy/issues/610#issuecomment-99170996)
  * Notify mpl-devel
  * Notify iris mailinglist
- * Publicize in other ways (perhaps twitter, G+ etc.)
- * Update https://github.com/SciTools/conda-recipes-scitools to build the new tag.
+ * Publicize in other ways (perhaps twitter, etc.)
+ * Update https://github.com/conda-forge/cartopy-feedstock to build the new tag.
